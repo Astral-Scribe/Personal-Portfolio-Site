@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-07T21:39:39.851Z",
+  "last_updated": "2026-12-08T10:40:47.897Z",
   "today": {
-    "total_seconds": 1151,
-    "human": "0h 19m"
+    "total_seconds": 0,
+    "human": "0h 0m"
   },
   "week": {
-    "total_seconds": 1417,
-    "human": "0h 23m"
+    "total_seconds": 3195,
+    "human": "0h 53m"
   },
   "month": {
-    "total_seconds": 1417,
-    "human": "0h 23m"
+    "total_seconds": 3195,
+    "human": "0h 53m"
   },
   "year": {
-    "total_seconds": 86306,
-    "human": "23h 58m"
+    "total_seconds": 88085,
+    "human": "24h 28m"
   },
   "all_time": {
-    "total_seconds": 86306,
-    "human": "23h 58m 26s",
+    "total_seconds": 88085,
+    "human": "24h 28m 5s",
     "top_projects": [
       {
         "name": "Jame-Gam-Game-Jam-Game",
-        "seconds": 50825,
-        "human": "14h 7m"
+        "seconds": 51065,
+        "human": "14h 11m"
       },
       {
         "name": "NCEA-Level-1-Computer-Science",
@@ -36,14 +36,14 @@
         "human": "1h"
       },
       {
+        "name": "MFG Gamblers Jam 2026",
+        "seconds": 2920,
+        "human": "48m"
+      },
+      {
         "name": "Restaurant_site",
         "seconds": 2045,
         "human": "34m"
-      },
-      {
-        "name": "metroidvania-rpg-game",
-        "seconds": 1585,
-        "human": "26m"
       }
     ]
   }
